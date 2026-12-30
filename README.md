@@ -163,6 +163,16 @@ Nel **Track Editor → categoria `Gates`** (in fondo alla lista) sono disponibil
 > Le piste salvate con i gate dedicati `NEC_*` richiedono che tutti i piloti della sessione abbiano installata questa mod per visualizzarli correttamente.
 
 ---
+
+### 6. Funzionalità in Lavorazione (Roadmap)
+Le seguenti evoluzioni sono attualmente in fase di progettazione e sviluppo per le prossime versioni della mod:
+
+- **Aggiornamento del modello 3D del drone NEC**: nuova geometria/estetica dedicata per il modello 3D NEON GRID NEC.
+- **Nuovi componenti per il Track Editor**: integrazione di ulteriori ostacoli, strutture e varchi dedicati NEC per la creazione dei tracciati.
+- **Pit-stop con cambio eliche (Tripala / Bipala)**: possibilità di effettuare il cambio eliche ai box durante la gara, con predisposizione dedicata per configurazioni **tripala** e **bipala**.
+- **Modalità Spettatore con telemetria di stanza**: interfaccia broadcast per gli spettatori in multiplayer con classifica live e statistiche complete di tutti i piloti nella stanza (giri, distacchi, batteria, DRS, pit-stop e stato gara).
+
+---
 ---
 
 <a id="english"></a>
@@ -300,3 +310,13 @@ In **Track Editor → `Gates` category** (at the bottom of the list), **11 dedic
 
 > [!IMPORTANT]
 > Tracks built using `NEC_*` objects require all pilots in the session to have this mod installed to display the custom gates.
+
+---
+
+### 6. Planned Features (Roadmap)
+The following features are currently in planning and development for upcoming releases:
+
+- **Updated 3D NEC Drone Model**: refreshed dedicated 3D geometry and visuals for the NEON GRID NEC quad.
+- **New Track Editor Components**: additional dedicated NEC obstacles, structures, and gates for track builders.
+- **Pit-Stop Propeller Swap (Tri-Blade / Bi-Blade)**: ability to swap propellers during a pit-stop, with dedicated support for **tri-blade** and **bi-blade** configurations.
+- **Spectator Mode with Full-Room Live Stats**: broadcast-style multiplayer spectator overlay displaying live standings and telemetry for every pilot in the room (laps, gaps, battery, DRS, pit-stops, and race status).
