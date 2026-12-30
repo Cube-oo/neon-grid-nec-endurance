@@ -18,6 +18,9 @@
   <a href="#track-editor">
     <img src="https://img.shields.io/badge/Track%20Editor-11%20NEC%20Gates-c444ff?style=for-the-badge" alt="11 Dedicated NEC Gates" />
   </a>
+  <a href="#spectator-mode">
+    <img src="https://img.shields.io/badge/Spectator%20Regia-v0.6.7%20Preview-ff4458?style=for-the-badge" alt="Spectator Broadcast Mode v0.6.7" />
+  </a>
 </p>
 
 > **Download diretto / Direct Download:** [`NEON_GRID_NEC_ENDURANCE_066.zip`](https://github.com/Cube-oo/neon-grid-nec-endurance/releases/download/v0.6.6/NEON_GRID_NEC_ENDURANCE_066.zip) — pagina delle versioni: [**Releases**](https://github.com/Cube-oo/neon-grid-nec-endurance/releases).
@@ -138,7 +141,8 @@ Premendo **`F6`** (o cliccando **`F6`** sulla barra DRS) si apre il **Quick OSD 
 
 | Tasto | Funzione |
 |---|---|
-| **`F6`** | Apri / chiudi Pannello Rapido OSD |
+| **`F5`** | Attiva / disattiva **Modalità Regia Spettatore F1/DRL** *(v0.6.7 — utilizzabile anche in Solo come anteprima)* |
+| **`F6`** | Apri / chiudi Pannello Rapido OSD *(o **Menu Regia** in modalità Spettatore)* |
 | **`F7`** | Alterna OSD Betaflight ↔ OSD Standard Velocidrone |
 | **`F8`** | Mostra / nascondi grafico `BATT TELEMETRY` |
 | **`F9`** | Riduci dimensione HUD (`-10%`) |
@@ -164,13 +168,34 @@ Nel **Track Editor → categoria `Gates`** (in fondo alla lista) sono disponibil
 
 ---
 
-### 6. Funzionalità in Lavorazione (Roadmap)
-Le seguenti evoluzioni sono attualmente in fase di progettazione e sviluppo per le prossime versioni della mod:
+<a id="spectator-mode"></a>
+### 6. Modalità Spettatore — Regia F1 / DRL *(Novità v0.6.7 — In fase di test)*
 
-- **Aggiornamento del modello 3D del drone NEC**: nuova geometria/estetica dedicata per il modello 3D NEON GRID NEC.
-- **Nuovi componenti per il Track Editor**: integrazione di ulteriori ostacoli, strutture e varchi dedicati NEC per la creazione dei tracciati.
-- **Pit-stop con cambio eliche (Tripala / Bipala)**: possibilità di effettuare il cambio eliche ai box durante la gara, con predisposizione dedicata per configurazioni **tripala** e **bipala**.
-- **Modalità Spettatore con telemetria di stanza**: interfaccia broadcast per gli spettatori in multiplayer con classifica live e statistiche complete di tutti i piloti nella stanza (giri, distacchi, batteria, DRS, pit-stop e stato gara).
+![Modalità Spettatore Regia F1/DRL NEON GRID NEC](assets/spectator-broadcast-mode.png)
+
+La versione **`0.6.7`** introduce una vera interfaccia **Regia Broadcast in stile F1 / DRL** direttamente dentro Velocidrone, alimentata da sincronizzazione telemetria peer-to-peer sulla stanza **Photon** (senza server esterni né configurazioni aggiuntive):
+
+- **Attivazione automatica + anteprima `F5`**: si attiva automaticamente quando entri in una stanza multiplayer come **Spettatore**, oppure può essere attivata/disattivata manualmente in qualsiasi momento con **`F5`** (anche in Solo per test e calibrazione layout).
+- **Sincronizzazione telemetria di stanza (`CustomProperties`)**:
+  - Ogni pilota con la `067` trasmette live voltaggio, cella, `USE %`, Ampere, `mAh`, `THR %`, `KM/H`, banca DRS + stato **`DRS ON`**, countdown Pitstop live (**`PIT 9s..1s`**), `PITS`, `EST X.XL`, `BOX`, `CRASHES`, `BEST LAP`, `LIVE DELTA` e `LAST 5 LAPS`.
+  - **Throttling adattivo Photon**: frequenza automatica in base ai partecipanti (`1.0 Hz` fino a 8 piloti, `0.66 Hz` fino a 12, `0.5 Hz` oltre 12) + invio immediato su eventi chiave (`DRS ON/OFF`, `Pitstop`, `Giro completato`, `BOX`), evitando saturazione di rete.
+  - **Fallback pulito per piloti vanilla**: chi vola senza mod compare comunque in classifica con i dati nativi (`Pos`, `Gap`, `Lap`, `KM/H`) e badge `NATIVE`.
+- **Moduli dell'interfaccia Regia**:
+  1. **Barra superiore `LIVE`**: nome stanza, cronometro gara, giro del leader, selettore camera rapido **`<` / `P# PILOTA` / `>`** e pulsante **`F6 REGIA MENU`**.
+  2. **Timing Tower a sinistra**: classifica completa live della stanza con barre batteria/DRS, badge stato (`TRACK`, `DRS ON`, `BOX`, `PIT Xs`, `FIN`) e **Click-to-Focus** (clicca sulla riga di un pilota per agganciare subito la camera spettatore su di lui).
+  3. **Battle Tracker & Eventi Race Control (in alto a destra)**: rilevamento automatico dei duelli ravvicinati (`< 1.2s`) con barra di prossimità e notifiche live (`PIT LANE`, `LOW RANGE`, `FASTEST LAP`).
+  4. **Dock Telemetria in basso**: scheda dettagliata del pilota attualmente seguito con `KM/H`, barra `THR %`, `A`, batteria + **sparkline tensione live** (con segmenti lime durante il DRS), barra `DRS BOOST` e striscia **`LAST 5 LAPS`**.
+  5. **Menu Regia (`F6`)**: attivazione/disattivazione singola di ogni blocco, modalità **`COMPACT TOWER`** (ideale per stanze 10–16 piloti), **`HUD SCALE`** e **`CLEAN FEED`** (1 clic per nascondere tutta la grafica in diretta/OBS).
+
+---
+
+### 7. Funzionalità in Lavorazione (Roadmap)
+Le seguenti evoluzioni sono in sviluppo per le prossime release:
+
+- ✅ **Modalità Spettatore con telemetria di stanza (Regia F1/DRL)** — *implementata in `v0.6.7`, attualmente in fase di test prima della pubblicazione della release.*
+- 🔧 **Aggiornamento del modello 3D del drone NEC**: nuova geometria/estetica dedicata per il modello 3D NEON GRID NEC.
+- 🔧 **Nuovi componenti per il Track Editor**: integrazione di ulteriori ostacoli, strutture e varchi dedicati NEC per la creazione dei tracciati.
+- 🔧 **Pit-stop con cambio eliche (Tripala / Bipala)**: possibilità di effettuare il cambio eliche ai box durante la gara, con predisposizione dedicata per configurazioni **tripala** e **bipala**.
 
 ---
 ---
@@ -288,7 +313,8 @@ Press **`F6`** (or click **`F6`** on the DRS bar) to open the **Quick OSD Menu**
 
 | Key | Action |
 |---|---|
-| **`F6`** | Open / close Quick OSD Menu |
+| **`F5`** | Toggle **F1/DRL Spectator Broadcast Mode** *(v0.6.7 — also works in Solo as live preview)* |
+| **`F6`** | Open / close Quick OSD Menu *(or **Regia Broadcast Menu** in Spectator Mode)* |
 | **`F7`** | Toggle Betaflight OSD ↔ Standard Velocidrone OSD |
 | **`F8`** | Show / hide `BATT TELEMETRY` chart |
 | **`F9`** | Decrease HUD scale (`-10%`) |
@@ -313,10 +339,30 @@ In **Track Editor → `Gates` category** (at the bottom of the list), **11 dedic
 
 ---
 
-### 6. Planned Features (Roadmap)
-The following features are currently in planning and development for upcoming releases:
+### 6. Spectator Broadcast Mode — F1 / DRL Style *(New in v0.6.7 — In Testing)*
 
-- **Updated 3D NEC Drone Model**: refreshed dedicated 3D geometry and visuals for the NEON GRID NEC quad.
-- **New Track Editor Components**: additional dedicated NEC obstacles, structures, and gates for track builders.
-- **Pit-Stop Propeller Swap (Tri-Blade / Bi-Blade)**: ability to swap propellers during a pit-stop, with dedicated support for **tri-blade** and **bi-blade** configurations.
-- **Spectator Mode with Full-Room Live Stats**: broadcast-style multiplayer spectator overlay displaying live standings and telemetry for every pilot in the room (laps, gaps, battery, DRS, pit-stops, and race status).
+![NEON GRID NEC Spectator Broadcast UI](assets/spectator-broadcast-mode.png)
+
+Version **`0.6.7`** adds a full **F1 / DRL-inspired Broadcast Spectator Overlay** directly inside Velocidrone, powered by zero-config peer-to-peer **Photon** room telemetry sync (no external servers required):
+
+- **Auto-Activation + `F5` Live Toggle**: opens automatically when joining a multiplayer room as a **Spectator**, or can be toggled manually anytime with **`F5`** (even in Solo for testing and layout tuning).
+- **Adaptive Photon Room Telemetry Sync (`CustomProperties`)**:
+  - Every `067` pilot broadcasts live pack/cell voltage, `USE %`, Amps, `mAh`, `THR %`, `KM/H`, DRS bank + **`DRS ON`** state, live Pitstop countdown (**`PIT 9s..1s`**), `PITS`, `EST X.XL`, `BOX`, `CRASHES`, `BEST LAP`, `LIVE DELTA`, and `LAST 5 LAPS`.
+  - **Adaptive Rate Throttling**: scales automatically with room size (`1.0 Hz` ≤ 8 players, `0.66 Hz` 9–12, `0.5 Hz` > 12) plus instant event-driven pushes (`DRS ON/OFF`, `Pitstop`, `Lap Complete`, `BOX`) to stay safely within Photon room limits.
+  - **Graceful Fallback for Stock Clients**: vanilla pilots without the mod still appear in standings with native race stats (`Pos`, `Gap`, `Lap`, `KM/H`) and a `NATIVE` tag.
+- **Broadcast Modules**:
+  1. **Top `LIVE` Broadcast Bar**: room info, race clock, leader lap, quick camera switcher **`<` / `P# PILOT` / `>`**, and **`F6 REGIA MENU`** button.
+  2. **Left Timing Tower**: full-room standings with live battery & DRS bars, status pills (`TRACK`, `DRS ON`, `BOX`, `PIT Xs`, `FIN`), and **Click-to-Focus** (click any pilot row to immediately lock the spectator camera onto that pilot).
+  3. **Top-Right Battle Tracker & Race Control Toasts**: automatic detection of close on-track battles (`< 1.2s`) with proximity bar, plus live strategy/event notifications (`PIT LANE`, `LOW RANGE`, `FASTEST LAP`).
+  4. **Bottom Focused-Pilot Telemetry Dock**: detailed live HUD for the currently viewed pilot — `KM/H`, `THR %` bar, `A`, battery + **live rolling voltage sparkline** (with neon lime DRS segments), `DRS BOOST` bar, and **`LAST 5 LAPS`** strip.
+  5. **Broadcast Quick Menu (`F6`)**: toggle every module individually, switch to **`COMPACT TOWER`** (ideal for 10–16 pilot lobbies), adjust **`HUD SCALE`**, or trigger **`CLEAN FEED`** (1-click hide all overlays for OBS/streaming).
+
+---
+
+### 7. Planned Features (Roadmap)
+The following features are in development for upcoming releases:
+
+- ✅ **Spectator Mode with Full-Room Live Stats (F1/DRL Broadcast UI)** — *implemented in `v0.6.7`, currently in testing prior to public release.*
+- 🔧 **Updated 3D NEC Drone Model**: refreshed dedicated 3D geometry and visuals for the NEON GRID NEC quad.
+- 🔧 **New Track Editor Components**: additional dedicated NEC obstacles, structures, and gates for track builders.
+- 🔧 **Pit-Stop Propeller Swap (Tri-Blade / Bi-Blade)**: ability to swap propellers during a pit-stop, with dedicated support for **tri-blade** and **bi-blade** configurations.
