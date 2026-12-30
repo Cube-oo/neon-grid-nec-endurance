@@ -2,7 +2,7 @@
   <img src="assets/neon-grid-logo.png" alt="NEON GRID SERIES" width="620" />
 </p>
 
-<h1 align="center">NEON GRID NEC ENDURANCE — Velocidrone Mod (v0.6.6)</h1>
+<h1 align="center">NEON GRID NEC ENDURANCE — Velocidrone Mod (v0.6.7)</h1>
 
 <p align="center">
   <strong>Lingua / Language:</strong> <a href="#italiano">🇮🇹 Italiano</a> &nbsp;|&nbsp; <a href="#english">🇬🇧 English</a>
@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/Cube-oo/neon-grid-nec-endurance/releases/latest">
-    <img src="https://img.shields.io/badge/Download-v0.6.6%20ZIP-a6ff00?style=for-the-badge&logo=github&logoColor=000000" alt="Download v0.6.6 ZIP" />
+    <img src="https://img.shields.io/badge/Download-v0.6.7%20ZIP-a6ff00?style=for-the-badge&logo=github&logoColor=000000" alt="Download v0.6.7 ZIP" />
   </a>
   <a href="#osd-map">
     <img src="https://img.shields.io/badge/OSD-Betaflight%20Style-00e0ff?style=for-the-badge" alt="Betaflight-Style OSD" />
@@ -19,11 +19,11 @@
     <img src="https://img.shields.io/badge/Track%20Editor-11%20NEC%20Gates-c444ff?style=for-the-badge" alt="11 Dedicated NEC Gates" />
   </a>
   <a href="#spectator-mode">
-    <img src="https://img.shields.io/badge/Spectator%20Regia-v0.6.7%20Preview-ff4458?style=for-the-badge" alt="Spectator Broadcast Mode v0.6.7" />
+    <img src="https://img.shields.io/badge/Spectator%20Regia-F1%20%2F%20DRL-ff4458?style=for-the-badge" alt="Spectator Broadcast Mode" />
   </a>
 </p>
 
-> **Download diretto / Direct Download:** [`NEON_GRID_NEC_ENDURANCE_066.zip`](https://github.com/Cube-oo/neon-grid-nec-endurance/releases/download/v0.6.6/NEON_GRID_NEC_ENDURANCE_066.zip) — pagina delle versioni: [**Releases**](https://github.com/Cube-oo/neon-grid-nec-endurance/releases).
+> **Download diretto / Direct Download:** [`NEON_GRID_NEC_ENDURANCE_067.zip`](https://github.com/Cube-oo/neon-grid-nec-endurance/releases/download/v0.6.7/NEON_GRID_NEC_ENDURANCE_067.zip) — pagina delle versioni: [**Releases**](https://github.com/Cube-oo/neon-grid-nec-endurance/releases).
 
 ---
 
@@ -41,16 +41,16 @@
 2. **Avvia `JSGME.exe`** una prima volta.
 3. Alla richiesta *"Enter the name of the folder where your mods will be stored"*, lascia il nome predefinito **`MODS`** e clicca **OK**: JSGME creerà automaticamente la cartella `Velocidrone\app\MODS\`.
 
-#### B. Installare e attivare la Mod `066`
-1. Scarica [`NEON_GRID_NEC_ENDURANCE_066.zip`](https://github.com/Cube-oo/neon-grid-nec-endurance/releases/download/v0.6.6/NEON_GRID_NEC_ENDURANCE_066.zip) dalla sezione [**Releases**](https://github.com/Cube-oo/neon-grid-nec-endurance/releases) ed estrailo dentro `Velocidrone\app\MODS\`.
-   - Verifica che il percorso risultante sia `Velocidrone\app\MODS\NEON_GRID_NEC_ENDURANCE_066\velocidrone_Data\...` (evita doppie sottocartelle nidificate come `NEON_GRID_NEC_ENDURANCE_066\NEON_GRID_NEC_ENDURANCE_066\`).
+#### B. Installare e attivare la Mod `067`
+1. Scarica [`NEON_GRID_NEC_ENDURANCE_067.zip`](https://github.com/Cube-oo/neon-grid-nec-endurance/releases/download/v0.6.7/NEON_GRID_NEC_ENDURANCE_067.zip) dalla sezione [**Releases**](https://github.com/Cube-oo/neon-grid-nec-endurance/releases) ed estrailo dentro `Velocidrone\app\MODS\`.
+   - Verifica che il percorso risultante sia `Velocidrone\app\MODS\NEON_GRID_NEC_ENDURANCE_067\velocidrone_Data\...` (evita doppie sottocartelle nidificate come `NEON_GRID_NEC_ENDURANCE_067\NEON_GRID_NEC_ENDURANCE_067\`).
 2. Apri **`JSGME.exe`** (da `Velocidrone\app\`).
-3. Nella colonna di sinistra (**Available Mods**), seleziona **`NEON_GRID_NEC_ENDURANCE_066`** e clicca il pulsante **`>`** per spostarla nella colonna di destra (**Activated Mods**).
+3. Nella colonna di sinistra (**Available Mods**), seleziona **`NEON_GRID_NEC_ENDURANCE_067`** e clicca il pulsante **`>`** per spostarla nella colonna di destra (**Activated Mods**).
 4. Chiudi JSGME e avvia **Velocidrone** normalmente.
 
 > [!TIP]
 > **Come disattivare la mod o aggiornare Velocidrone in sicurezza:**
-> - Per tornare al simulatore originale (o **prima** di installare un aggiornamento del launcher di Velocidrone), apri JSGME, seleziona `NEON_GRID_NEC_ENDURANCE_066` nella colonna di destra e clicca **`<`**.
+> - Per tornare al simulatore originale (o **prima** di installare un aggiornamento del launcher di Velocidrone), apri JSGME, seleziona `NEON_GRID_NEC_ENDURANCE_067` nella colonna di destra e clicca **`<`**.
 > - Non attivare mai due versioni diverse della mod NEC contemporaneamente: disattiva sempre la versione precedente prima di attivare quella nuova.
 
 #### C. Cosa cambia al primo avvio
@@ -169,7 +169,7 @@ Nel **Track Editor → categoria `Gates`** (in fondo alla lista) sono disponibil
 ---
 
 <a id="spectator-mode"></a>
-### 6. Modalità Spettatore — Regia F1 / DRL *(Novità v0.6.7 — In fase di test)*
+### 6. Modalità Spettatore — Regia F1 / DRL *(Novità v0.6.7)*
 
 ![Modalità Spettatore Regia F1/DRL NEON GRID NEC](assets/spectator-broadcast-mode.png)
 
@@ -192,7 +192,7 @@ La versione **`0.6.7`** introduce una vera interfaccia **Regia Broadcast in stil
 ### 7. Funzionalità in Lavorazione (Roadmap)
 Le seguenti evoluzioni sono in sviluppo per le prossime release:
 
-- ✅ **Modalità Spettatore con telemetria di stanza (Regia F1/DRL)** — *implementata in `v0.6.7`, attualmente in fase di test prima della pubblicazione della release.*
+- ✅ **Modalità Spettatore con telemetria di stanza (Regia F1/DRL)** — *rilasciata nella **`v0.6.7`**!*
 - 🔧 **Aggiornamento del modello 3D del drone NEC**: nuova geometria/estetica dedicata per il modello 3D NEON GRID NEC.
 - 🔧 **Nuovi componenti per il Track Editor**: integrazione di ulteriori ostacoli, strutture e varchi dedicati NEC per la creazione dei tracciati.
 - 🔧 **Pit-stop con cambio eliche (Tripala / Bipala)**: possibilità di effettuare il cambio eliche ai box durante la gara, con predisposizione dedicata per configurazioni **tripala** e **bipala**.
@@ -214,16 +214,16 @@ Le seguenti evoluzioni sono in sviluppo per le prossime release:
 2. **Run `JSGME.exe`** once.
 3. When prompted for the mods folder name, keep the default **`MODS`** and click **OK**: JSGME will automatically create `Velocidrone\app\MODS\`.
 
-#### B. Install & Enable Mod `066`
-1. Download [`NEON_GRID_NEC_ENDURANCE_066.zip`](https://github.com/Cube-oo/neon-grid-nec-endurance/releases/download/v0.6.6/NEON_GRID_NEC_ENDURANCE_066.zip) from [**Releases**](https://github.com/Cube-oo/neon-grid-nec-endurance/releases) and extract it into `Velocidrone\app\MODS\`.
-   - Make sure the resulting path is `Velocidrone\app\MODS\NEON_GRID_NEC_ENDURANCE_066\velocidrone_Data\...` (avoid double-nested folders such as `NEON_GRID_NEC_ENDURANCE_066\NEON_GRID_NEC_ENDURANCE_066\`).
+#### B. Install & Enable Mod `067`
+1. Download [`NEON_GRID_NEC_ENDURANCE_067.zip`](https://github.com/Cube-oo/neon-grid-nec-endurance/releases/download/v0.6.7/NEON_GRID_NEC_ENDURANCE_067.zip) from [**Releases**](https://github.com/Cube-oo/neon-grid-nec-endurance/releases) and extract it into `Velocidrone\app\MODS\`.
+   - Make sure the resulting path is `Velocidrone\app\MODS\NEON_GRID_NEC_ENDURANCE_067\velocidrone_Data\...` (avoid double-nested folders such as `NEON_GRID_NEC_ENDURANCE_067\NEON_GRID_NEC_ENDURANCE_067\`).
 2. Open **`JSGME.exe`** (inside `Velocidrone\app\`).
-3. In the left column (**Available Mods**), select **`NEON_GRID_NEC_ENDURANCE_066`** and click **`>`** to move it to the right column (**Activated Mods**).
+3. In the left column (**Available Mods**), select **`NEON_GRID_NEC_ENDURANCE_067`** and click **`>`** to move it to the right column (**Activated Mods**).
 4. Close JSGME and launch **Velocidrone** as usual.
 
 > [!TIP]
 > **Safely disabling the mod or updating Velocidrone:**
-> - To revert to stock Velocidrone (or **before** running a Velocidrone launcher update), open JSGME, select `NEON_GRID_NEC_ENDURANCE_066` in the right column, and click **`<`**.
+> - To revert to stock Velocidrone (or **before** running a Velocidrone launcher update), open JSGME, select `NEON_GRID_NEC_ENDURANCE_067` in the right column, and click **`<`**.
 > - Never enable two versions of the NEC mod at the same time — always deactivate the older version first.
 
 #### C. First Launch Notes
@@ -339,7 +339,7 @@ In **Track Editor → `Gates` category** (at the bottom of the list), **11 dedic
 
 ---
 
-### 6. Spectator Broadcast Mode — F1 / DRL Style *(New in v0.6.7 — In Testing)*
+### 6. Spectator Broadcast Mode — F1 / DRL Style *(New in v0.6.7)*
 
 ![NEON GRID NEC Spectator Broadcast UI](assets/spectator-broadcast-mode.png)
 
@@ -362,7 +362,7 @@ Version **`0.6.7`** adds a full **F1 / DRL-inspired Broadcast Spectator Overlay*
 ### 7. Planned Features (Roadmap)
 The following features are in development for upcoming releases:
 
-- ✅ **Spectator Mode with Full-Room Live Stats (F1/DRL Broadcast UI)** — *implemented in `v0.6.7`, currently in testing prior to public release.*
+- ✅ **Spectator Mode with Full-Room Live Stats (F1/DRL Broadcast UI)** — *released in **`v0.6.7`**!*
 - 🔧 **Updated 3D NEC Drone Model**: refreshed dedicated 3D geometry and visuals for the NEON GRID NEC quad.
 - 🔧 **New Track Editor Components**: additional dedicated NEC obstacles, structures, and gates for track builders.
 - 🔧 **Pit-Stop Propeller Swap (Tri-Blade / Bi-Blade)**: ability to swap propellers during a pit-stop, with dedicated support for **tri-blade** and **bi-blade** configurations.
